@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senior AI Business Center | 30년 내공에 AI 날개를 달다</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="시니어 전문가의 30년 내공과 AI의 만남. 수익 창출을 위한 실전 AI 교육 및 커뮤니티.">
+    <meta name="keywords" content="시니어 AI, AI 비즈니스, 수익형 AI, 전자책 자동출판, AI 마케팅">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Noto+Sans+KR:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-dark: #1d4ed8;
+            --secondary: #64748b;
+            --dark: #0f172a;
+            --glass: rgba(255, 255, 255, 0.7);
+            --glass-dark: rgba(15, 23, 42, 0.8);
+        }
+
+        body {
+            font-family: 'Outfit', 'Noto Sans KR', sans-serif;
+            scroll-behavior: smooth;
+            background-color: #f8fafc;
+        }
+
+        .glass-nav {
+            background: var(--glass);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .hero-section {
+            position: relative;
+            background: url('./assets/images/hero.png') no-repeat center center;
+            background-size: cover;
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(90deg, #0f172a 30%, rgba(15, 23, 42, 0.4) 100%);
+        }
+
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .card-hover:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        .animate-reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+
+        .animate-reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* 로딩 애니메이션 */
+        .loader {
+            border: 2px solid #f3f3f3;
+            border-top: 2px solid var(--primary);
+            border-radius: 50%;
+            width: 18px;
+            height: 18px;
+            animation: spin 1s linear infinite;
+            display: inline-block;
+            vertical-align: middle;
+            margin-right: 8px;
+        }
+
+        @keyframes spin {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, #60a5fa 0%, #2563eb 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+    </style>
+</head>
+
+<body class="text-slate-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-brain text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="text-2xl font-extrabold tracking-tight text-slate-900">Senior <span
+                                class="text-blue-600">AI</span></span>
+                        <p class="text-[10px] uppercase tracking-widest text-slate-500 font-bold -mt-1">Business Center
+                        </p>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-10">
+                    <a href="#vision" class="text-sm font-semibold hover:text-blue-600 transition">비전</a>
+                    <a href="#services" class="text-sm font-semibold hover:text-blue-600 transition">핵심 서비스</a>
+                    <a href="#community" class="text-sm font-semibold hover:text-blue-600 transition">커뮤니티</a>
+                    <a href="#contact"
+                        class="bg-blue-600 text-white px-6 py-2.5 rounded-full text-sm font-bold hover:bg-blue-700 transition shadow-lg shadow-blue-500/30">상담
+                        신청하기</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10 w-full">
+            <div class="max-w-3xl">
+                <div
+                    class="inline-flex items-center space-x-2 bg-blue-500/10 border border-blue-500/20 px-4 py-2 rounded-full mb-8">
+                    <span class="flex h-2 w-2 rounded-full bg-blue-500 animate-pulse"></span>
+                    <span class="text-blue-400 text-xs font-bold tracking-widest uppercase">Expertise meets AI
+                        Intelligence</span>
+                </div>
+                <h1 class="text-5xl md:text-7xl font-extrabold text-white mb-8 leading-[1.1]">
+                    30년 <span class="gradient-text">내공</span>의 전문가,<br>
+                    <span class="italic font-light">AI 날개</span>를 달다
+                </h1>
+                <p class="text-xl text-slate-300 mb-10 max-w-xl leading-relaxed font-light">
+                    단순한 도구 학습이 아닙니다. 수십 년의 현장 경험을 디지털 자산으로 치환하여, AI로 직접 수익을 창출하는 <span
+                        class="text-white font-medium">'오너의 길'</span>을 제시합니다.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-5">
+                    <a href="#contact"
+                        class="bg-blue-600 text-white px-10 py-5 rounded-xl text-lg font-bold hover:bg-blue-700 transition shadow-xl shadow-blue-600/20 text-center">
+                        무료 상담 신청하기
+                    </a>
+                    <a href="#services"
+                        class="bg-white/5 backdrop-blur-md text-white border border-white/20 px-10 py-5 rounded-xl text-lg font-bold hover:bg-white/10 transition text-center">
+                        서비스 둘러보기
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Vision Section -->
+    <section id="vision" class="py-32 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="grid lg:grid-cols-2 gap-20 items-center">
+                <div class="animate-reveal">
+                    <h2 class="text-4xl font-extrabold mb-8 text-slate-900 leading-tight">
+                        "단순한 지식이 아닌,<br><span class="text-blue-600">비즈니스 해결책</span>을 드립니다"
+                    </h2>
+                    <p class="text-lg text-slate-600 mb-10 leading-relaxed">
+                        우리는 있으면 좋은 '비타민' 같은 교육을 지양합니다. 사업 현장에서 즉시 비용을 절감하고 매출을 극대화하는 <strong>실전형 AI 솔루션</strong>에 집중합니다.
+                    </p>
+                    <div class="grid gap-6">
+                        <div class="flex items-start p-4 bg-slate-50 rounded-2xl border border-slate-100 italic">
+                            <i class="fas fa-check-circle text-blue-600 mt-1 mr-4"></i>
+                            <div>
+                                <h4 class="font-bold mb-1">외주비 제로 시스템</h4>
+                                <p class="text-sm text-slate-500 italic">웹사이트부터 디자인, 광고까지 AI로 한 사람이 해결합니다.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start p-4 bg-slate-50 rounded-2xl border border-slate-100 italic">
+                            <i class="fas fa-check-circle text-blue-600 mt-1 mr-4"></i>
+                            <div>
+                                <h4 class="font-bold mb-1">지식의 자산화</h4>
+                                <p class="text-sm text-slate-500 italic">30년의 노하우를 전자책과 플랫폼 강의로 자동 전환합니다.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start p-4 bg-slate-50 rounded-2xl border border-slate-100 italic">
+                            <i class="fas fa-check-circle text-blue-600 mt-1 mr-4"></i>
+                            <div>
+                                <h4 class="font-bold mb-1">관리형 오너로의 전환</h4>
+                                <p class="text-sm text-slate-500 italic">반복적 실무는 AI에 맡기고, 오너는 비즈니스 본질에만 집중합니다.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative animate-reveal">
+                    <div class="bg-slate-900 p-12 rounded-[2rem] shadow-2xl relative overflow-hidden group">
+                        <div
+                            class="absolute inset-0 bg-blue-600/10 opacity-0 group-hover:opacity-100 transition-opacity">
+                        </div>
+                        <div class="relative z-10 text-center">
+                            <div
+                                class="w-20 h-20 bg-blue-600 rounded-3xl flex items-center justify-center text-4xl text-white mx-auto mb-8 shadow-xl shadow-blue-600/40">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h4 class="text-2xl font-bold text-white mb-4">시니어 디지털 트랜스포메이션</h4>
+                            <p class="text-slate-400 italic font-light leading-relaxed">
+                                "나이는 이제 장벽이 아니라, <br>풍부한 경험이 AI라는 무기를 만나 폭발하는 순간입니다."
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Decoration -->
+                    <div class="absolute -top-10 -right-10 w-40 h-40 bg-blue-600/10 rounded-full blur-3xl"></div>
+                    <div class="absolute -bottom-10 -left-10 w-40 h-40 bg-blue-600/10 rounded-full blur-3xl"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Services -->
+    <section id="services" class="py-32 bg-slate-50 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12 relative z-10">
+            <div class="text-center mb-20 animate-reveal">
+                <span class="text-blue-600 font-bold tracking-widest text-xs uppercase mb-4 block">Core Services</span>
+                <h2 class="text-4xl md:text-5xl font-extrabold mb-6">현실적인 수익화 모델</h2>
+                <p class="text-slate-500 max-w-2xl mx-auto">이동 중에도, 집에서도 즉각적인 결과물을 창출하는 실전 프로세스입니다.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-10 rounded-3xl shadow-sm border border-slate-100 card-hover animate-reveal">
+                    <div
+                        class="w-16 h-16 bg-blue-50 text-blue-600 rounded-2xl flex items-center justify-center text-3xl mb-8">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">AI 전자책 자동 출판</h3>
+                    <p class="text-slate-600 mb-8 leading-relaxed">당신의 전문 지식을 AI와 대화만으로 60페이지 분량의 체계적인 PDF 전자책으로 완성합니다.
+                        잠자는 동안에도 들어오는 인세 수익의 시작입니다.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs font-bold bg-blue-50 text-blue-600 px-3 py-1 rounded-full">#Claude3.5
+                            #PDF출판</span>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-white p-10 rounded-3xl shadow-sm border border-slate-100 card-hover animate-reveal"
+                    style="transition-delay: 0.1s;">
+                    <div
+                        class="w-16 h-16 bg-emerald-50 text-emerald-600 rounded-2xl flex items-center justify-center text-3xl mb-8">
+                        <i class="fas fa-paper-plane"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">AI 마케팅 자동화</h3>
+                    <p class="text-slate-600 mb-8 leading-relaxed">블로그, 유튜브, 인스타그램 콘텐츠를 AI가 기획부터 제작까지 수행합니다. 단 한 명의 운영자로
+                        수백 명의 마케팅 효과를 누리세요.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs font-bold bg-emerald-50 text-emerald-600 px-3 py-1 rounded-full">#SNS자동화
+                            #콘텐츠수익</span>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-white p-10 rounded-3xl shadow-sm border border-slate-100 card-hover animate-reveal"
+                    style="transition-delay: 0.2s;">
+                    <div
+                        class="w-16 h-16 bg-violet-50 text-violet-600 rounded-2xl flex items-center justify-center text-3xl mb-8">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">1인 기업 AI 빌더</h3>
+                    <p class="text-slate-600 mb-8 leading-relaxed">수백만 원 들던 홈페이지와 업무 관리 시스템을 노코드 AI로 직접 구축합니다. 초기 창업 비용을
+                        혁신적으로 절감합니다.</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs font-bold bg-violet-50 text-violet-600 px-3 py-1 rounded-full">#웹제작
+                            #자동화시스템</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Community Section -->
+    <section id="community" class="py-32 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div
+                class="bg-blue-600 rounded-[3rem] p-12 md:p-20 text-white relative overflow-hidden shadow-3xl shadow-blue-600/40">
+                <div class="absolute top-0 right-0 w-1/2 h-full opacity-10 pointer-events-none">
+                    <svg class="h-full w-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+                        <path d="M0 0 L100 0 L100 100 Z" fill="white" />
+                    </svg>
+                </div>
+                <div class="relative z-10 grid lg:grid-cols-2 gap-16 items-center">
+                    <div>
+                        <h2 class="text-4xl md:text-5xl font-extrabold mb-8 leading-tight">함께 할 때,<br>비로소 사업이 됩니다.</h2>
+                        <p class="text-xl text-blue-100 mb-12 leading-relaxed font-light">
+                            매주 정기 오프라인 학습과 온라인 실시간 피드백을 통해 막막했던 기술적 장벽을 파트너들과 함께 해결합니다.
+                        </p>
+                        <div class="grid sm:grid-cols-3 gap-4">
+                            <div class="bg-white/10 backdrop-blur-sm p-6 rounded-2xl border border-white/20">
+                                <h5 class="font-bold text-lg mb-2">실전 학습</h5>
+                                <p class="text-xs text-blue-100">매주 수요일 오전</p>
+                            </div>
+                            <div class="bg-white/10 backdrop-blur-sm p-6 rounded-2xl border border-white/20">
+                                <h5 class="font-bold text-lg mb-2">리더스 클럽</h5>
+                                <p class="text-xs text-blue-100">매달 명사 초청</p>
+                            </div>
+                            <div class="bg-white/10 backdrop-blur-sm p-6 rounded-2xl border border-white/20">
+                                <h5 class="font-bold text-lg mb-2">24h Q&A</h5>
+                                <p class="text-xs text-blue-100">상시 전문가 답변</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hidden lg:block">
+                        <div class="bg-white/5 p-8 rounded-3xl border border-white/10 glass-card">
+                            <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?auto=format&fit=crop&q=80&w=800"
+                                alt="Networking"
+                                class="rounded-2xl shadow-2xl grayscale hover:grayscale-0 transition duration-700">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact" class="py-32 bg-slate-950 text-white relative">
+        <div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+            <h2 class="text-4xl font-extrabold mb-8">지금 바로 시작하세요</h2>
+            <p class="text-slate-400 mb-16 max-w-2xl mx-auto italic">망설임은 기회비용일 뿐입니다. 당신의 30년 경험에 지금 AI를 더하세요.</p>
+
+            <div class="bg-slate-900 p-10 md:p-16 rounded-[2.5rem] text-left border border-slate-800 shadow-2xl">
+                <!-- FORM START -->
+                <form id="contactForm" class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label
+                                class="block text-xs font-bold text-slate-500 uppercase tracking-widest mb-2">성함</label>
+                            <input type="text" name="name" required placeholder="홍길동"
+                                class="w-full px-6 py-4 rounded-xl bg-slate-800 border border-slate-700 text-white focus:ring-2 focus:ring-blue-500 focus:border-transparent transition outline-none">
+                        </div>
+                        <div>
+                            <label
+                                class="block text-xs font-bold text-slate-500 uppercase tracking-widest mb-2">이메일</label>
+                            <input type="email" name="email" required placeholder="name@email.com"
+                                class="w-full px-6 py-4 rounded-xl bg-slate-800 border border-slate-700 text-white focus:ring-2 focus:ring-blue-500 focus:border-transparent transition outline-none">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-500 uppercase tracking-widest mb-2">상담 희망
+                            내용</label>
+                        <textarea name="interest" required placeholder="예: 시니어 AI 전자책 출판 과정 관심 등"
+                            class="w-full px-6 py-4 rounded-xl bg-slate-800 border border-slate-700 text-white h-32 focus:ring-2 focus:ring-blue-500 focus:border-transparent transition outline-none"></textarea>
+                    </div>
+                    <button type="submit" id="submitBtn"
+                        class="w-full bg-blue-600 py-5 rounded-xl font-extrabold text-lg hover:bg-blue-700 transition flex items-center justify-center shadow-xl shadow-blue-600/20">
+                        <span id="btnText">상담 신청 및 가이드북 받기</span>
+                    </button>
+                </form>
+                <!-- FORM END -->
+
+                <div id="successMsg" class="hidden text-center py-10">
+                    <div
+                        class="w-20 h-20 bg-emerald-500/20 text-emerald-500 rounded-full flex items-center justify-center text-3xl mx-auto mb-6">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">신청이 완료되었습니다!</h3>
+                    <p class="text-slate-400 italic">24시간 이내에 전문가가 연락드릴 예정입니다.</p>
+                </div>
+            </div>
+
+            <div class="mt-20 pt-10 border-t border-slate-900 text-slate-600 text-sm">
+                <p>&copy; 2025 Senior AI Business Center. <br class="sm:hidden"> Empowering Experience with
+                    Intelligence.</p>
+            </div>
+        </div>
+
+        <!-- Decoration -->
+        <div class="absolute top-0 right-0 w-96 h-96 bg-blue-600/5 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-blue-600/5 rounded-full blur-3xl"></div>
+    </footer>
+
+    <script>
+        // Intersection Observer for Reveal Animations
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.animate-reveal').forEach(el => observer.observe(el));
+
+        // Form Handling
+        // 1. https://formspree.io/ 에 가입합니다.
+        // 2. 새로운 Form을 만들고 받은 'Form ID'를 아래에 입력하세요.
+        const FORMSPREE_ID = 'xbdzonjo';
+        const FORMSPREE_URL = `https://formspree.io/f/${FORMSPREE_ID}`;
+
+        const form = document.getElementById('contactForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const btnText = document.getElementById('btnText');
+        const successMsg = document.getElementById('successMsg');
+
+        form.addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            if (FORMSPREE_ID.includes('여기에')) {
+                alert('알림: Formspree ID가 설정되지 않았습니다. 가이드에 따라 ID를 입력해 주세요.');
+                return;
+            }
+
+            // Loading state
+            submitBtn.disabled = true;
+            btnText.innerHTML = '<span class="loader"></span> 전송 중...';
+
+            const formData = new FormData(form);
+            const data = {
+                name: formData.get('name'),
+                email: formData.get('email'),
+                interest: formData.get('interest')
+            };
+
+            fetch(FORMSPREE_URL, {
+                method: 'POST',
+                headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' },
+                body: JSON.stringify(data)
+            })
+                .then(response => {
+                    if (response.ok) {
+                        form.reset();
+                        form.classList.add('hidden');
+                        successMsg.classList.remove('hidden');
+                    } else {
+                        response.json().then(data => {
+                            if (Object.hasOwn(data, 'errors')) {
+                                alert(data["errors"].map(error => error["message"]).join(", "));
+                            } else {
+                                alert("오류가 발생했습니다. 잠시 후 다시 시도해 주세요.");
+                            }
+                        });
+                        submitBtn.disabled = false;
+                        btnText.innerText = '상담 신청 및 가이드북 받기';
+                    }
+                })
+                .catch(error => {
+                    console.error('Error:', error);
+                    alert('네트워크 오류가 발생했습니다. 인터넷 연결을 확인해 주세요.');
+                    submitBtn.disabled = false;
+                    btnText.innerText = '상담 신청 및 가이드북 받기';
+                });
+        });
+    </script>
+
+</body>
+
+</html>
